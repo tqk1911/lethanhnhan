@@ -288,13 +288,8 @@ transition: top 0.3s ease, left 0.3s ease;
   }
 
   .btn {
-    display: block;
-    width: 85%;
-    max-width: 280px;
-    margin: 10px auto;
-    padding: 13px 20px;
-    font-size: 1rem;
-  }
+  margin: 0 12px;
+}
 
   #mode-toggle,
   #music-btn {
